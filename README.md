@@ -1,4 +1,4 @@
-[NOMBRE DE LA APP]
+Rothold
 A personal desktop tool that creates short videos and uploads them to the
 user's own social media accounts.
 
