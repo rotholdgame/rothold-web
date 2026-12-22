@@ -21,6 +21,6 @@ PRIVACY POLICY
   access from your TikTok account settings.
 
 CONTACT
-[CORREO DE CONTACTO]
+rothold.game@gmail.com
 
 Last updated: December 22, 2026
